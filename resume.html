@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume • Nuwan</title>
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- custom cursor -->
+  <div class="cursor cursor-circle"></div>
+  <div class="cursor cursor-point"></div>
+
+  <main>
+    <!-- NAV (same structure as other pages, with Resume tab) -->
+    <nav class="hide">
+      <a href="home.html" class="signature getHover">
+        <img src="./img/signature.png" class="signature getHover" alt="Signature">
+      </a>
+      <ul class="stroke">
+        <li class="nav-link nav-about getHover">
+          <a href="about.html#summary" class="getHover">
+            About
+            <i class='bx bx-chevron-down'></i>
+          </a>
+          <ul class="about-submenu">
+            <li><a href="about.html#scouting" class="getHover">Scouting</a></li>
+            <li><a href="about.html#lego" class="getHover">Lego</a></li>
+          </ul>
+        </li>
+        <li class="nav-link getHover">
+          <a href="projects.html">Projects</a>
+        </li>
+        <li class="nav-link getHover">
+          <a href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-link getHover">
+          <a href="resume.html">Resume</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- MAIN RESUME CARD -->
+    <section class="resume-layout hide">
+      <div class="resume-card">
+        <div class="resume-header">
+          <h1>Resume</h1>
+          <p>
+            Embedded view of my resume. You can scroll inside it, or open it in a new tab from the PDF controls.
+          </p>
+        </div>
+
+        <div class="resume-frame">
+          <iframe
+            src="assets/resume.pdf"
+            class="resume-embed"
+            title="Nuwan Dewasurendra – Resume"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM BAR -->
+    <div class="bottom-section hide">
+      <p></p>
+      <ul class="social-media">
+        <li>
+          <a href="#" class="getHover">
+            <i class='bx bxl-gmail'></i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="getHover">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/CampfireCoding" class="getHover" target="_blank" rel="noopener noreferrer">
+            <i class='bx bxl-github'></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+  <script src="resume.js"></script>
+</body>
+
+</html>

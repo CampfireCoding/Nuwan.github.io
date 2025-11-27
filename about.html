@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About • Nuwan</title>
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-page">
+  <!-- custom cursor -->
+  <div class="cursor cursor-circle"></div>
+  <div class="cursor cursor-point"></div>
+
+  <main class="about-main">
+    <!-- NAVBAR -->
+    <nav class="hide">
+      <a href="home.html" class="signature getHover">
+        <img src="./img/signature.png" class="signature getHover" alt="Signature">
+      </a>
+
+      <ul class="stroke">
+        <!-- ABOUT + submenu linking into about.html -->
+        <li class="nav-link nav-about getHover">
+          <a href="about.html#summary" class="getHover">
+            About
+            <i class='bx bx-chevron-down'></i>
+          </a>
+          <ul class="about-submenu">
+            <li><a href="about.html#scouting" class="getHover">Scouting</a></li>
+            <li><a href="about.html#lego" class="getHover">Lego</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-link getHover">
+          <a href="projects.html">Projects</a>
+        </li>
+        <li class="nav-link getHover">
+          <a href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-link getHover">
+          <a href="resume.html">Resume</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- MIDDLE LAYOUT (left list + right scrolling sections) -->
+    <section class="about-layout hide">
+      <!-- Left column: stays still -->
+      <aside class="about-progress">
+        <button class="about-progress-item active getHover" data-section="summary">
+          <span class="about-progress-dot"></span>
+          <span class="about-progress-label">Summary</span>
+        </button>
+        <button class="about-progress-item getHover" data-section="scouting">
+          <span class="about-progress-dot"></span>
+          <span class="about-progress-label">Scouting</span>
+        </button>
+        <button class="about-progress-item getHover" data-section="lego">
+          <span class="about-progress-dot"></span>
+          <span class="about-progress-label">Lego</span>
+        </button>
+      </aside>
+
+      <!-- Right column: scrolls & snaps -->
+      <section class="about-sections">
+        <!-- SUMMARY -->
+        <section class="about-section visible" id="summary" data-section="summary">
+          <div class="about-section-inner">
+            <div class="about-text-block">
+              <h1>About <span>me.</span></h1>
+              <p>
+                I like building interfaces that feel smooth and responsive –
+                motion, small interactions, and layouts that react to the mouse.
+              </p>
+              <p>
+                This site is where I experiment with front-end ideas: animations,
+                visuals, and random UI experiments that might or might not work at first.
+              </p>
+              <p>
+                Scroll down to move between sections, or click on the labels on the left
+                to jump straight to one.
+              </p>
+            </div>
+
+            <div class="about-image-col">
+              <div class="about-image-frame getHover">
+                <img src="./img/image.png" alt="Placeholder">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCOUTING -->
+        <section class="about-section" id="scouting" data-section="scouting">
+          <div class="about-section-inner">
+            <div class="about-image-col">
+              <div class="about-image-frame getHover">
+                <img src="./img/image.png" alt="Scouting placeholder">
+              </div>
+            </div>
+
+            <div class="about-text-block">
+              <h2>Scouting</h2>
+              <p>
+                Placeholder for now – think late nights around a fire, random survival
+                skills, getting lost and figuring it out.
+              </p>
+              <p>Later this could include:</p>
+              <ul>
+                <li>Trips / events you’ve been on</li>
+                <li>Badges or milestones</li>
+                <li>How scouting changes the way you think and build things</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- LEGO -->
+        <section class="about-section" id="lego" data-section="lego">
+          <div class="about-section-inner">
+            <div class="about-text-block">
+              <h2>Lego</h2>
+              <p>
+                Another placeholder – shelves of builds, random parts, and rebuilding
+                the same set just to see what else it can become.
+              </p>
+              <p>Later this might turn into:</p>
+              <ul>
+                <li>Pictures of your favourite builds</li>
+                <li>Custom creations and how you designed them</li>
+                <li>How Lego “building” connects to how you code and design</li>
+              </ul>
+            </div>
+
+            <div class="about-image-col">
+              <div class="about-image-frame getHover">
+                <img src="./img/image.png" alt="Lego placeholder">
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+
+    <!-- BOTTOM BAR -->
+    <div class="bottom-section hide">
+      <p></p>
+      <ul class="social-media">
+        <li>
+          <a href="#" class="getHover">
+            <i class='bx bxl-gmail'></i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="getHover">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/CampfireCoding" class="getHover" target="_blank" rel="noopener noreferrer">
+            <i class='bx bxl-github'></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+  <script src="about.js"></script>
+</body>
+
+</html>
